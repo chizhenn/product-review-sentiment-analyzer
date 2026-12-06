@@ -2,7 +2,7 @@
 
 Two ways to classify product reviews and turn them into insights. The first compares pre-trained transformer models (DistilBERT and multilingual BERT). The second is an LLM web app (ILMU or Gemini) that explains each sentiment and summarises the overall product feedback.
 
-NLP group project.
+Natural Language Processing (NLP) group project.
 
 **Tech stack:** Python, Hugging Face Transformers & Datasets, scikit-learn, Seaborn, ipywidgets, ILMU API, Gemini API, HTML/CSS/JavaScript
 
